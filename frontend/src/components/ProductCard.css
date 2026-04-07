@@ -1,0 +1,14 @@
+.product-card {
+  background: #f5efe6;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-title {
+  font-family: 'Playfair Display';
+}

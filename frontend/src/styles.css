@@ -1,0 +1,170 @@
+:root {
+  --bg: #f8f5f2;
+  --card: #ffffff;
+  --primary: #d6c1a3;
+  --text: #2c2c2c;
+  --muted: #8a817c;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, .logo {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+.logo {
+  letter-spacing: 4px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: var(--bg);
+  border-bottom: 1px solid #e5ded6;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* Container */
+.container {
+  padding: 50px 60px;
+}
+
+/* Heading */
+.container h1 {
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Card */
+.card {
+  background: var(--card);
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-weight: 500;
+}
+
+.price {
+  color: var(--muted);
+}
+
+/* Image */
+.card img {
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* Text */
+.card h3 {
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+.price {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.card a {
+  text-decoration: none;
+  font-size: 14px;
+  color: black;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.hero {
+  height: 80vh;
+  background-image: url("https://images.unsplash.com/photo-1591561954557-26941169b49e");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-content {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 30px;
+  max-width: 400px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
